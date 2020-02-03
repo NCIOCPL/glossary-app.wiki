@@ -6,18 +6,18 @@ We can use 'stub' function to test calls
 
 As an example from CTS on Cancer.gov:
 
-`When('user is navigating to {string}', (a) => {`
-  `cy.visit(a);`
-  `Cypress.on('window:before:load', (win) => {`
-    `// because this is called before any scripts`
-    `// have loaded - the ga function is undefined`
-    `// so we need to create it.`
-    `win.ga = cy.stub().as('ga')`
+`When('user is navigating to {string}', (a) => {
+  cy.visit(a);
+  Cypress.on('window:before:load', (win) => {
+    // because this is called before any scripts
+    // have loaded - the ga function is undefined
+    // so we need to create it.
+    win.ga = cy.stub().as('ga')
     
-  `})`
-`});`
+  })
+});
 
-`Then('analytics should be captured', () => {`
-  `cy.get('@ga').should('be.calledWith', 'create', 'UA-33523145-1');`
-  `cy.get('@ga').should('be.calledWith', 'GSA_ENOR0.send', 'pageview','/about-cancer/treatment/clinical-trials/search/v?id=NCI-2014-01507&loc=0&rl=1');`
-`});`
+Then('analytics should be captured', () => {
+  cy.get('@ga').should('be.calledWith', 'create', 'UA-33523145-1');
+  cy.get('@ga').should('be.calledWith', 'GSA_ENOR0.send', 'pageview','/about-cancer/treatment/clinical-trials/search/v?id=NCI-2014-01507&loc=0&rl=1');
+});`
