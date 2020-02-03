@@ -2,7 +2,7 @@ Below is an example repository that uses Cypress logic to test Google Analytics
 
 [example-repo](https://github.com/cypress-io/cypress-example-recipes/tree/master/examples/stubbing-spying__google-analytics/cypress/integration)
 
-We can use 'stub' function to test calls
+We can use 'stub' or 'spy' function to test calls
 
 As an example from CTS on Cancer.gov:
 
@@ -15,6 +15,8 @@ As an example from CTS on Cancer.gov:
     `// have loaded - the ga function is undefined`
     `// so we need to create it.`
     `win.ga = cy.stub().as('ga')`
+      or
+`win.ga = cy.spy().as('ga')`
     
   `})`
 `});`
