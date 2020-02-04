@@ -30,14 +30,14 @@ Then('analytics should be captured', () => {
 });
 ```
 ### Console output produced:
-
+```
 * function("create", "UA-33523145-1", "cancer.gov", ...)
 * function("GSA_ENOR0.set", "transport", "xhr")
 * function("GSA_ENOR0.set", "anonymizeIp", true)
 * ......
 * function("GSA_ENOR0.send", "pageview", "/publications/dictionaries/cancer-terms")
 * (XHR) GET 200 /Dictionary.Service/v1/search?dictionary=term&searchText=A&language=English&searchType=exact&offset=0&maxResuts=0
-
+```
 
 **Another way to see network requests is this:**
 ```
@@ -50,12 +50,12 @@ Then('I want to see the response', () => {
 });
 ```
 ### Console output produced:
-
+```
 * www.cancer.gov/about-cancer/treatment/clinical-trials/search/r?loc=0&rl=1 
 * assets.adobedtm.com/f1bfa9f7170c81b1a9a9ec…teLib-5ff92daf02fb17e3cde09f428916a8a5755a6d10.js
 * ........
 * script.crazyegg.com/pages/scripts/0076/4407.js 
 * assets.adobedtm.com/f1bfa9f7170c81b1a9a9ec…tents-cbd237779a0378f9bd9c3365efea0f9199efb897.js
-
+```
 
 
