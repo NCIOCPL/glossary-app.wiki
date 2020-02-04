@@ -40,15 +40,15 @@ Then('analytics should be captured', () => {
 
 
 **Another way to see network requests is this:**
+```
+Then('I want to see the response', () => {
+  cy.window().then((win) => {
+   var networkrequests = win.performance.getEntries().map(r => r.name);
+    cy.log(networkrequests);
 
-`Then('I want to see the response', () => {`
-  `cy.window().then((win) => {`
-    `var networkrequests = win.performance.getEntries().map(r => r.name);`
-    `cy.log(networkrequests);`
-
-  `})`
-`});`
-
+  })
+});
+```
 ### Console output produced:
 
 * www.cancer.gov/about-cancer/treatment/clinical-trials/search/r?loc=0&rl=1 
