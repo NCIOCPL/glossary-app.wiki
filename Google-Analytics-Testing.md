@@ -27,3 +27,17 @@ As an example from CTS on Cancer.gov:
 
   `cy.get('@ga').should('be.calledWith', 'GSA_ENOR0.send', 'pageview','/about-cancer/treatment/clinical-trials/search/v?id=NCI-2014-01507&loc=0&rl=1');`
 `});`
+
+
+Another way to see network requests is this: 
+
+`Then('I want to see the response', () => {`
+  `cy.window().then((win) => {`
+    `var networkrequests = win.performance.getEntries().map(r => r.name);`
+    `cy.log(networkrequests);`
+
+  `})`
+`});`
+
+
+
