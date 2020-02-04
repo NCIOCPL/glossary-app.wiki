@@ -6,6 +6,7 @@ We can use 'stub' or 'spy' function to test calls
 
 As an example from CTS on Cancer.gov:
 
+```
 `When('user is navigating to {string}', (a) => {`
 
   `cy.visit(a);`
@@ -27,7 +28,7 @@ As an example from CTS on Cancer.gov:
 
   `cy.get('@ga').should('be.calledWith', 'GSA_ENOR0.send', 'pageview','/about-cancer/treatment/clinical-trials/search/v?id=NCI-2014-01507&loc=0&rl=1');`
 `});`
-
+```
 ### Console output produced:
 
 * function("create", "UA-33523145-1", "cancer.gov", ...)
