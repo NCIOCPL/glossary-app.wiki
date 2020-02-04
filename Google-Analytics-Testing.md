@@ -38,7 +38,7 @@ As an example from CTS on Cancer.gov:
 * (XHR) GET 200 /Dictionary.Service/v1/search?dictionary=term&searchText=A&language=English&searchType=exact&offset=0&maxResuts=0
 
 
-_**Another way to see network requests is this: **_
+**Another way to see network requests is this: **
 
 `Then('I want to see the response', () => {`
   `cy.window().then((win) => {`
