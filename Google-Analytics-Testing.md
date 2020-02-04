@@ -2,9 +2,9 @@
 
 [example-repo](https://github.com/cypress-io/cypress-example-recipes/tree/master/examples/stubbing-spying__google-analytics/cypress/integration)
 
-We can use 'stub' or 'spy' function to test calls
+_We can use 'stub' or 'spy' function to test calls_
 
-As an example from CTS on Cancer.gov:
+Example code to test CTS on Cancer.gov:
 
 ```
 When('user is navigating to {string}', (a) => {
