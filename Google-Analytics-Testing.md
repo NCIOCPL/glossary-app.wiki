@@ -28,8 +28,51 @@ As an example from CTS on Cancer.gov:
   `cy.get('@ga').should('be.calledWith', 'GSA_ENOR0.send', 'pageview','/about-cancer/treatment/clinical-trials/search/v?id=NCI-2014-01507&loc=0&rl=1');`
 `});`
 
+Console output produced:
 
-Another way to see network requests is this: 
+`
+(SPY-2)
+function("create", "UA-33523145-1", "cancer.gov", ...)
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "transport", "xhr")
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "anonymizeIp", true)
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "forceSSL", true)
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "referrer", "")
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "dimension1", "HHS")
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "dimension2", "HHS - NCI")
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "dimension3", "20181010 v4.1 - Universal Analytics")
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "dimension4", "unspecified:cancer.gov")
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "dimension5", "unspecified:cancer.gov")
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "dimension6", "https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js")
+ga
+(SPY-2)
+function("GSA_ENOR0.set", "dimension7", "https:")
+ga
+(SPY-2)
+function("GSA_ENOR0.send", "pageview", "/publications/dictionaries/cancer-terms")
+ga
+(XHR)
+GET 200 /Dictionary.Service/v1/search?dictionary=term&searchText=A&language=English&searchType=exact&offset=0&maxResuts=0`
+_**Another way to see network requests is this: **_
 
 `Then('I want to see the response', () => {`
   `cy.window().then((win) => {`
