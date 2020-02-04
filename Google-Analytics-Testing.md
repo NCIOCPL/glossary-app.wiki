@@ -1,6 +1,6 @@
 ### Below is an example repository that uses Cypress logic to test Google Analytics
 
-[example-repo](https://github.com/cypress-io/cypress-example-recipes/tree/master/examples/stubbing-spying__google-analytics/cypress/integration)  <=source code came from there
+               [example-repo](https://github.com/cypress-io/cypress-example-recipes/tree/master/examples/stubbing-spying__google-analytics/cypress/integration)        <=source code came from there
 
 _We can use 'stub' or 'spy' function to test calls_
 
