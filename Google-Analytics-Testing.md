@@ -1,4 +1,4 @@
-# Below is an example repository that uses Cypress logic to test Google Analytics
+### Below is an example repository that uses Cypress logic to test Google Analytics
 
 [example-repo](https://github.com/cypress-io/cypress-example-recipes/tree/master/examples/stubbing-spying__google-analytics/cypress/integration)
 
@@ -28,7 +28,7 @@ As an example from CTS on Cancer.gov:
   `cy.get('@ga').should('be.calledWith', 'GSA_ENOR0.send', 'pageview','/about-cancer/treatment/clinical-trials/search/v?id=NCI-2014-01507&loc=0&rl=1');`
 `});`
 
-# Console output produced:
+### Console output produced:
 
 * function("create", "UA-33523145-1", "cancer.gov", ...)
 * function("GSA_ENOR0.set", "transport", "xhr")
