@@ -50,11 +50,11 @@ _**Another way to see network requests is this: **_
 
 ### Console output produced:
 
-* "https://www.cancer.gov/about-cancer/treatment/clinical-trials/search/r?loc=0&rl=1", 
-* "https://assets.adobedtm.com/f1bfa9f7170c81b1a9a9ec…teLib-5ff92daf02fb17e3cde09f428916a8a5755a6d10.js", 
+* www.cancer.gov/about-cancer/treatment/clinical-trials/search/r?loc=0&rl=1 
+* assets.adobedtm.com/f1bfa9f7170c81b1a9a9ec…teLib-5ff92daf02fb17e3cde09f428916a8a5755a6d10.js
 * ........
-* https://script.crazyegg.com/pages/scripts/0076/4407.js", 
-* "https://assets.adobedtm.com/f1bfa9f7170c81b1a9a9ec…tents-cbd237779a0378f9bd9c3365efea0f9199efb897.js", 
+* script.crazyegg.com/pages/scripts/0076/4407.js 
+* assets.adobedtm.com/f1bfa9f7170c81b1a9a9ec…tents-cbd237779a0378f9bd9c3365efea0f9199efb897.js
 
 
 
