@@ -7,8 +7,23 @@ Then the page title is "pageTitle"
 _Setting up the initialAppParams:_
 ```gherkin  
 Background:
-        Given "dictionaryName " is set to "Cancer.gov"
-        And "language" is set to "en"
+Given "dictionaryName " is set to "Cancer.gov"
+Given "dictionaryName" is set to "Genetics"
+And "language" is set to "en"
+And "language" is set to "es"
+And "altLanguageDictionaryBasePath" is set to "/espanol/publicaciones/diccionario"
+And "altLanguageDictionaryBasePath" is set to "/publications/dictionaries/cancer-terms"
+And "audience" is set to "Patient"
+And "audience" is set to "HealthProfessional"
+And "dictionaryTitle" is set to "Diccionario de cáncer"
+And "dictionaryTitle" is set to "NCI Dictionary of Genetics Terms"
+And "baseHost" is set to "http://localhost:3000"
+And "canonicalHost" is set to "https://www.cancer.gov"
+And "siteName" is set to "National Cancer Institute"
+And "siteName" is set to "Instituto Nacional del Cáncer"
+And "searchBoxTitle" is set to "Search NCI's Dictionary of Cancer Terms"  
+And "searchBoxTitle" is set to "Buscar en el Diccionario de cáncer"  
+
 ```
 
 
@@ -120,8 +135,10 @@ And each result displays its full definition below the link for the term
 And the page is showing the expand results for letter "A"
 And the URL does not include "/expand/A"
 And URL has "/expand"
-Then search results page displays results title "# results found for: "A"
-Then the page displays "No matches message"
+Then search results page displays results title "# results found for: "A""
+Then the page displays "No matches were found for the word or phrase you entered. Please check your spelling, and try searching again. You can also type the first few letters of your word or phrase, or click a letter in the alphabet and browse through the list of terms that begin with that letter."
+
+Then the page displays "No se encontraron resultados para lo que usted busca. Revise si escribió correctamente e inténtelo de nuevo. También puede escribir las primeras letras de la palabra o frase que busca o hacer clic en la letra del alfabeto y revisar la lista de términos que empiezan con esa letra."
 ```  
 ```gherkin 
 Then '<meta name="robots" content="index" />' exists in the data for the page
