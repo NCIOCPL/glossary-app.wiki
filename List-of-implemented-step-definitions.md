@@ -1,7 +1,9 @@
 Glossary
 Common steps:
+```gherkin
+Then the page title is "pageTitle"
 
-
+```
 _Setting up the initialAppParams:_
 ```gherkin  
 Background:
