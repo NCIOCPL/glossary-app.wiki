@@ -28,16 +28,17 @@ Then the pronunciation text does not appear on the page
 Then there is no audio player or icon
 And there is an audio player with the url "pronunciationUrl" before the phonetic spelling
 When the user clicks the audio speaker icon
-        Then the pronunciation for "metastatic" should play
-        And a pause button appears in place of the speaker icon
-        When user clicks pause
-        Then the audio track pauses and the play icon appears
-        When user clicks play icon
-        Then audio plays from where it was paused and the pause icon appears
-        When audio has finished playing, the button returns to the audio speaker icon
+Then the pronunciation for "metastatic" should play
+And a pause button appears in place of the speaker icon
+When user clicks pause
+Then the audio track pauses and the play icon appears
+When user clicks play icon
+Then audio plays from where it was paused and the pause icon appears
+When audio has finished playing, the button returns to the audio speaker icon
 ```
 
 _**Media:**_
+
 _Image:_
 ```gherkin
 Then there should be a CGOV Image at position 1 with the following
